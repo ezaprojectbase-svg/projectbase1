@@ -1,0 +1,14 @@
+{
+  "name": "ifdhal-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "wrangler pages dev public --d1=DB",
+    "deploy": "wrangler pages deploy public",
+    "db:init:remote": "wrangler d1 execute ifdhal_portfolio_db --remote --file=schema.sql",
+    "db:init:local": "wrangler d1 execute ifdhal_portfolio_db --local --file=schema.sql"
+  },
+  "devDependencies": {
+    "wrangler": "^3.90.0"
+  }
+}
