@@ -5,4 +5,4 @@ pages_build_output_dir = "public"
 [[d1_databases]]
 binding = "DB"
 database_name = "ifdhal_portfolio_db"
-database_id = "REPLACE_WITH_YOUR_DATABASE_ID"
+database_id = "5fc17cf5-e5e8-49cf-b5f9-49160524982d"
